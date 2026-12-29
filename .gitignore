@@ -9,10 +9,9 @@
 # ==============================================================================
 # Local-only OpenCode overlay (work providers, MCP secrets, etc.).
 # Merged with opencode/shared/*.base.json by scripts/build_opencode_config.
-# Tracked: README and *.example template files only.
+# Tracked: example files only.
 # ==============================================================================
 opencode/local/*
-!opencode/local/README.md
 !opencode/local/*.example
 
 # ==============================================================================

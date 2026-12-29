@@ -13,7 +13,8 @@ if [[ $(uname -a) == *x86_64* ]]; then
     fi
 
     brew trust fluxcd/tap
-    brew bundle --global
+    brew trust --formula anomalyco/tap/opencode-v2
+    brew bundle --file="${0:A:h:h}/.Brewfile"
 elif [[ $(uname -a) == *aarch64* ]]; then
     echo "Determined CPU architecture to be 'ARM' and OS to be Linux, using ..."
 
@@ -37,7 +38,8 @@ elif [[ $(uname -a) == *arm64* ]]; then
     fi
 
     brew trust fluxcd/tap
-    brew bundle --global
+    brew trust --formula anomalyco/tap/opencode-v2
+    brew bundle --file="${0:A:h:h}/.Brewfile"
 else
     echo "Unsupported/unknown CPU architecture"
 fi

@@ -20,7 +20,8 @@ brew "yq"
 brew "gh"
 brew "mise"
 brew "uv"
-brew "opencode"
+tap "anomalyco/tap"
+brew "anomalyco/tap/opencode-v2"
 
 # Install project-specific tooling
 # I might be able to remove all of these in favor of 'mise' configuration
